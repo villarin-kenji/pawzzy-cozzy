@@ -1,0 +1,22 @@
+:root{
+  --blue-900:#0b2a5b; --blue-700:#1d4ea3; --blue-500:#3b82d6; --blue-200:#cfe2fa; --blue-50:#eef5fd; --white:#fff;
+  --radius:14px; --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Nunito",sans-serif;color:var(--blue-900);background:var(--white);line-height:1.6}
+h1,h2,h3{font-family:"Arsenal",sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+img{max-width:100%;display:block}
+a{color:var(--blue-700)}
+:focus-visible{outline:3px solid var(--blue-500);outline-offset:3px}
+.container{width:min(var(--max),92%);margin-inline:auto}
+.section{padding:clamp(3rem,8vw,6rem) 0}
+.section.tint{background:var(--blue-50)}
+.btn{display:inline-block;padding:.8rem 1.6rem;border-radius:999px;background:var(--blue-700);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--blue-700);cursor:pointer;font:inherit;font-weight:700;transition:background .2s,color .2s}
+.btn:hover{background:var(--blue-900);border-color:var(--blue-900)}
+.btn.light{background:#fff;color:var(--blue-700);border-color:#fff}
+.btn.light:hover{background:var(--blue-50)}
+.btn.outline{background:transparent;color:var(--blue-700)}
+.btn.outline:hover{background:var(--blue-700);color:#fff}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

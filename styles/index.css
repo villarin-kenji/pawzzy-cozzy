@@ -1,0 +1,15 @@
+.hero{position:relative;min-height:78vh;display:grid;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(11,42,91,.88),rgba(11,42,91,.35) 70%),url("../assets/index_background.png") center/cover}
+.hero .copy-block{max-width:560px}
+.hero h2{font-size:clamp(2.4rem,7vw,4.4rem);font-style:italic}
+.hero p{font-size:1.15rem;margin:0 0 1.2rem}.hero .lead{font-family:"Arsenal",sans-serif;font-size:1.6rem;font-style:italic;margin-bottom:.4rem}
+.hero .btn+.btn{margin-left:.6rem}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}.cat .price{display:block;margin-top:.5rem;font-weight:800}
+.cat{background:#fff;border:1px solid var(--blue-200);border-radius:var(--radius);padding:1.6rem;text-decoration:none;color:var(--blue-900);transition:border-color .2s,transform .2s}
+.cat:hover{border-color:var(--blue-500);transform:translateY(-3px)}
+.cat h3{font-size:1.4rem;color:var(--blue-700)}
+.cat p{margin:0;font-size:.95rem}
+.promo{background:var(--blue-700);color:#fff;border-radius:calc(var(--radius)*2);padding:clamp(2rem,6vw,4rem);display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.promo h2{margin:0}
+.promo p{margin:.3rem 0 0}
+@media (max-width:900px){.cats{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.cats{grid-template-columns:1fr}.hero .btn+.btn{margin:.6rem 0 0}}

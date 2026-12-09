@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Pawzzy Cozzy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arsenal:ital,wght@0,400;0,700;1,400;1,700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+    <header>
+        <input type="checkbox" id="menu" class="menu-toggle">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Pawzzy Cozzy home">
+                <img src="assets/website_logo.png" class="logo" alt="">
+                <div class="title">
+                    <h1 class="bold">Pawzzy</h1>
+                    <h1>Cozzy</h1>
+                </div>
+            </a>
+            <input class="search-bar" type="search" placeholder="Search products here!" aria-label="Search products">
+            <a href="cart.html" class="cart-button" aria-label="Cart, 3 items">
+                <img src="assets/cart.svg" alt=""><span class="count">3</span>
+            </a>
+            <label for="menu" class="menu-label" aria-label="Toggle menu">&#9776;</label>
+        </div>
+            <nav class="nav" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About us</a></li><li><a href="mission.html">Mission and Vision</a></li><li><a href="products.html">Products</a></li><li><a href="services.html">Services</a></li><li><a href="team.html">Organizational Chart</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container"><div class="copy-block">
+                <h2>A cozy place for every paw</h2>
+                <p class="lead">Love, Comfort, and Care for your pet</p>
+                <p>“We’re providing the Pawsitively Qualities of Pet Care”</p>
+                <a class="btn light" href="products.html">Shop products</a> <a class="btn outline" href="about.html" style="color:#fff;border-color:#fff">Learn more</a>
+            </div></div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <h2>More ways to care</h2>
+                <div class="cats">
+                    <a class="cat" href="services.html"><h3>Pet Pick Up and Drop Off</h3><span class="price">₱200</span></a>
+                    <a class="cat" href="services.html"><h3>Grooming Service</h3><span class="price">₱1,500</span></a>
+                    <a class="cat" href="services.html"><h3>Daily Check Up</h3><span class="price">₱500</span></a>
+                    <a class="cat" href="services.html"><h3>Product and Care Consultation</h3><span class="price">₱2,000</span></a>
+                </div>
+            </div>
+        </section>
+        <section class="section tint">
+            <div class="container">
+                <h2>Shop essentials</h2>
+                <div class="grid">
+            <article class="card">
+                <div class="thumb"><img src="assets/products/pet-bed.png" alt="Pet Bed"></div>
+                <div class="card-body"><h3>Pet Bed</h3><p class="desc">A soft and comfortable place for pets to rest.</p><span class="price">₱350</span><a class="btn outline" href="cart.html">Add to cart</a></div>
+            </article>
+            <article class="card">
+                <div class="thumb"><img src="assets/products/pet-treats.png" alt="Pet Treats"></div>
+                <div class="card-body"><h3>Pet Treats</h3><p class="desc">A tasty snack for pets to enjoy.</p><span class="price">₱250</span><a class="btn outline" href="cart.html">Add to cart</a></div>
+            </article>
+            <article class="card">
+                <div class="thumb"><img src="assets/products/pet-shampoo.png" alt="Pet Shampoo"></div>
+                <div class="card-body"><h3>Pet Shampoo</h3><p class="desc">Helps clean your pet’s fur and keep it fresh. It is suitable for pet owners who bathe their cats or dogs at home.</p><span class="price">₱120</span><a class="btn outline" href="cart.html">Add to cart</a></div>
+            </article>
+            <article class="card">
+                <div class="thumb"><img src="assets/products/pet-toys.png" alt="Pet Toys"></div>
+                <div class="card-body"><h3>Pet Toys</h3><p class="desc">Engaging toys designed to keep your pets entertained and active.</p><span class="price">₱350</span><a class="btn outline" href="cart.html">Add to cart</a></div>
+            </article>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container"><div class="promo">
+                <div><h2>Free service</h2><p>Pet Photo Update, Paw Wipe and Welcome Treat.</p></div>
+                <a class="btn light" href="services.html">See services</a>
+            </div></div>
+        </section>
+    </main>
+    <footer>
+        <div class="container footer-grid">
+            <div><img class="foot-logo" src="assets/website_logo.png" alt=""><h3>Pawzzy Cozzy</h3><p>We’re providing the Pawsitively Qualities of Pet Care</p></div>
+            <div><h3>Shop</h3><a href="products.html">Products</a><a href="services.html">Services</a><a href="cart.html">Cart</a></div>
+            <div><h3>Company</h3><a href="about.html">About us</a><a href="mission.html">Mission and Vision</a><a href="team.html">Organizational Chart</a><a href="contact.html">Contact</a></div>
+        </div>
+        <div class="container copy">&copy; 2026 Pawzzy Cozzy. All rights reserved.</div>
+    </footer>
+</body>
+</html>
